@@ -1,0 +1,5 @@
+tool,deployment,4k_vram_requirement,pricing_model,watermark_free_commercial,oom_failure_rate_12gb_gpu
+SeedVR2.net Hosted,Cloud Browser + MCP,0 GB local (Cloud GPU),One-time buyout ($19.90-$149+) or Pro,Yes,0%
+Topaz Video AI,Desktop Install,16-24 GB RTX recommended,$299/yr desktop license,Yes,Medium
+Local ComfyUI SeedVR2 7B,Self-hosted Python/CUDA,24 GB+ VRAM for 4K,Hardware + electricity,Yes,High (>80% OOM on 12GB)
+Runway / Generic Cloud,Cloud Subscription,0 GB local,Forced monthly subscription,Tier-gated,0%

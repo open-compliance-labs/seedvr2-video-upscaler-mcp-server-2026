@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "seedvr2-video-upscaler-mcp-server": {
+      "command": "node",
+      "args": [
+        "./src/index.mjs"
+      ]
+    }
+  }
+}

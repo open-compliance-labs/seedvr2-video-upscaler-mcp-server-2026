@@ -1,0 +1,22 @@
+{
+  "name": "@open-compliance-labs/seedvr2-video-upscaler-mcp-server-2026",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for SeedVR2 4K AI video upscaling: VRAM OOM diagnostics, credit estimator, FFmpeg preflight & one-time buyout workflow.",
+  "type": "module",
+  "bin": {
+    "seedvr2-video-upscaler-mcp-server-2026": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/index.mjs",
+    "test": "node --test ./test/mcp.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "homepage": "https://seedvr2.net/4k-video-upscaler",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-compliance-labs/seedvr2-video-upscaler-mcp-server-2026.git"
+  }
+}
